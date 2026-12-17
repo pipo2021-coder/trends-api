@@ -1,0 +1,51 @@
+id,name,region,targetAudiencePrimary,targetAudienceSecondary,editorialLine,active
+1,Soy Paceño,La Paz,18 - 45 años,"18 - 45. clase media para abajo, amigable, popular",Informativo general,True
+2,Radar Illimani,La Paz,30 - 65años,"30-65. Tradicional, conservador de derecha, clon de panamericana",Comunitario y ciudadano,True
+3,Noticiero Millenials,La Paz,20-45 años,,entretenimiento y noticias,True
+4,LP Today,La Paz,18-45 años,de ultraderecha ligado a movimientos libertarios,Informa desde un enfoque economico y liberal,True
+5,El Incendiario,La Paz,18-40 años,"es conspiranoico, estilo RKC, no se basa en noticias verificadas, todo lo que es chisme es bienvenido, todo lo que sea alerta tambien",Medio que no se basa en información corroborada,True
+6,El Alto Informa,El Alto,25-60 años,"noticias vecinales, locales y nacionales",Noticias locales,True
+7,Jach'a Marka Noticias,El Alto,30-65 años,"Indigenista, comunitario, movimientos sociales","Popular, comunitario e intercultural",True
+8,Alteño Alerta,El Alto,18-45 años,"Fiscalización ciudadana, anticorrupción","Directo, fiscalizador y urbano",True
+9,De la Ceja,El Alto,25-55 años,"Popular, vecinal y sindical",Cercano y participativo,True
+10,Altura Digital,El Alto,16-35 años,"Juvenil, digital y tendencia","�gil, multimedia y viral",True
+11,La Voz del Pagador,Oruro,35-70 años,tradicional,Formal y tradicional,True
+12,Pulso Orureño,Oruro,20-50 años,"Centro, gestión pública",Analítico y ciudadano,True
+13,Daily Oruro,Oruro,25-60 años,Generalista,Informativo y dinámico,True
+14,Sajama Reporte,Oruro,30-65 años,"Turismo, patrimonio y medio ambiente",Cultural y descriptivo,True
+15,Minería 4.0 Oruro,Oruro,20-45 años,"Productivista, economía regional",Técnico y moderno,True
+16,Cerro Abierto,Potosí,25-60 años,Fiscalización pública,Investigativo y crítico,True
+17,Pulso Potosino,Potosí,20-50 años,Centro regionalista,�gil y ciudadano,True
+18,Potosí Económico,Potosí,30-65 años,Desarrollo económico y minería,Técnico y analítico,True
+19,Voces del Sumaj Orcko,Potosí,35-75 años,Tradicionalista y cultural,Cultural y patrimonial,True
+20,Potosí Conecta,Potosí,18-40 años,"Juvenil, innovación",Digital y multimedia,True
+21,Oriente Noticias,Santa Cruz,25-65 años,Regionalista moderado,Profesional y directo,True
+22,Pulso Empresarial,Santa Cruz,25-60 años,"Liberal, promercado",Técnico y ejecutivo,True
+23,Cruceño al Día,Santa Cruz,25-60 años,Generalista,Informativo y popular,True
+24,Voces del Oriente,Santa Cruz,30-70 años,Desarrollo económico y agroindustria,Analítico,True
+25,SCZ Viral,Santa Cruz,15-35 años,"Juvenil, entretenimiento",Informal y digital,True
+26,Valle Central Noticias,Cochabamba,30-65 años,"Moderado, generalista",Formal y equilibrado,True
+27,La Llajta Hoy,Cochabamba,18-45 años,Ciudadano y participativo,Cercano y urbano,True
+28,Pulso del Valle,Cochabamba,25-60 años,Centro progresista,Analítico,True
+29,Tunari Al Vivo,Cochabamba,30-65 años,Ambientalista y desarrollo local,Cultural y reflexivo,True
+30,Cocha Trending,Cochabamba,15-35 años,Juvenil y entretenimiento,Informal y digital,True
+31,Capital Noticias,Chuquisaca,30-60 años,Tradicional y republicano,Formal e institucional,True
+32,Sucre en Debate,Chuquisaca,20-50 años,Liberal y analítico,Argumentativo,True
+33,Pulso Chuquisaqueño,Chuquisaca,25-60 años,Generalista,Informativo,True
+34,La Voz de Charcas,Chuquisaca,35-75 años,"Conservador, histórico",Académico y cultural,True
+35,Sucre Click,Chuquisaca,16-35 años,"Juvenil, redes sociales",Rápido y digital,True
+36,Chapaco Notas,Tarija,25-65 años,Regionalista moderado,Cercano y regional,True
+37,Pulso Chapaco,Tarija,20-50 años,Fiscalizador local,Ciudadano y dinámico,True
+38,Tarija al Día,Tarija,25-60 años,Generalista,Informativo,True
+39,Guadalquivir Reporte,Tarija,35-70 años,Patrimonio y desarrollo,Cultural y descriptivo,True
+40,Tarija Trends,Tarija,15-35 años,Juvenil y lifestyle,Fresco y multimedia,True
+41,Radio Acre Bolivia,Pando,25-65 años,Generalista,Informativo,True
+42,Pulso Pandino,Pando,20-50 años,Fiscalización pública,Ciudadanía y actualidad,True
+43,Frontera Norte,Pando,25-60 años,Desarrollo fronterizo,Analítico,True
+44,Amazonas News,Pando,30-65 años,Indigenista y ambiental,Cultural y territorial,True
+45,Pando Digital,Pando,18-40 años,Juvenil y tecnológica,Digital y multimedia,True
+46,Mamoré Noticias,Beni,25-65 años,Regionalista,,True
+47,Pulso del Beni,Beni,20-50 años,Fiscalización local,Ciudadano,True
+48,Amazonía Today,Beni,25-65 años,Agronegocio,"Ambiental, economía, analítico",True
+49,Voces de Moxos,Beni,35-75 años,Patrimonial e indígena,Cultural e histórico,True
+50,Beni Conecta,Beni,16-40 años,"Juvenil, innovación",Multimedia y ágil,True
